@@ -1,0 +1,16 @@
+.env
+.env.*
+*.pem
+*.key
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+.godot/
+.DS_Store
+runs/
+logs/
+artifacts/
+*.mp4
+*.jsonl
+responses*.csv

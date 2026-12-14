@@ -1,0 +1,1 @@
+typesafe-mario[mario] @ https://github.com/fhshaik/typesafe-mario/archive/ca22449ed187118d19326d1f54b01b6636578aa4.zip

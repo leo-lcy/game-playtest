@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Border Check · Jev</title>
+  <link rel="icon" href="/game/index.icon.png">
+  <link rel="stylesheet" href="/style.css?v=8">
+  <script defer src="/demo.js?v=9"></script>
+</head>
+<body>
+  <main class="layout">
+    <header class="top">
+      <div><h1>Border Check</h1><p>GameCraft-Bench · Godot Web demo</p></div>
+      <span id="mode" class="pill" aria-live="polite">Connecting</span>
+    </header>
+    <section class="arena" aria-label="Game view">
+      <div class="arena-header">
+        <h2>Game view</h2>
+        <span id="board-meta">Loading game</span>
+      </div>
+      <iframe id="game" inert title="Border Check Game view" src="/game/index.html?v=8" allow="autoplay"></iframe>
+
+    </section>
+    <aside class="decisions" aria-label="Decisions">
+      <h2>Jev Decisions</h2>
+      <p id="model">Waiting for model</p>
+      <dl class="counters">
+        <div><dt>Day</dt><dd id="attempts">0</dd></div>
+        <div><dt>Reviewed</dt><dd id="experience">0</dd></div>
+        <div><dt>Correct</dt><dd id="presses-left">0</dd></div>
+      </dl>
+      <div class="probabilities">
+        <div class="direction" data-dir="approve"><span>Approve</span><meter min="0" max="1" value="0"></meter><strong>—</strong></div>
+        <div class="direction" data-dir="deny"><span>Deny</span><meter min="0" max="1" value="0"></meter><strong>—</strong></div>
+      </div>
+      <button id="auto" type="button" disabled>Start</button>
+      <p id="status" role="status">Loading game</p>
+      <h3>Recent stamps</h3>
+      <ol id="history" aria-label="Recent decisions"><li class="empty">Actions appear here after starting</li></ol>
+    </aside>
+  </main>
+</body>
+</html>
