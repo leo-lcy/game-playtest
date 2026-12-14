@@ -1,0 +1,30 @@
+Session log - adapters/bordercheck/logs/jev-20261213-230712-047513.jsonl
+Jev API - http://127.0.0.1:8770/
+127.0.0.1 - - [13/Dec/2026 23:07:13] "GET /game/index.html HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2026 23:07:13] "GET /game/index.png HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2026 23:07:13] "GET /game/index.js HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2026 23:07:13] "GET /game/index.wasm HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2026 23:07:13] "GET /game/index.pck HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2026 23:07:13] "GET /game/index.icon.png HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2026 23:07:14] "GET /game/index.audio.position.worklet.js HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2026 23:07:14] "GET /game/index.audio.worklet.js HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2026 23:07:16] "POST /api/decision HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2026 23:07:18] "POST /api/decision HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2026 23:07:20] "POST /api/decision HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2026 23:07:22] "POST /api/decision HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2026 23:07:24] "POST /api/decision HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2026 23:07:26] "POST /api/decision HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2026 23:07:28] "POST /api/decision HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2026 23:07:30] "POST /api/decision HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2026 23:07:32] "POST /api/decision HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2026 23:07:34] "POST /api/decision HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2026 23:07:36] "POST /api/decision HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2026 23:07:39] "POST /api/decision HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2026 23:07:41] "POST /api/decision HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2026 23:07:44] "POST /api/decision HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2026 23:07:46] "POST /api/decision HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2026 23:07:48] "POST /api/decision HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2026 23:07:50] "POST /api/decision HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2026 23:07:52] "POST /api/decision HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2026 23:07:54] "POST /api/decision HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2026 23:07:57] "POST /api/decision HTTP/1.1" 200 -

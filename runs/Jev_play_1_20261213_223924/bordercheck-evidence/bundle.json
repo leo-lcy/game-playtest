@@ -1,0 +1,35 @@
+{
+  "game": "bordercheck",
+  "runs": [
+    {
+      "id": "run-1",
+      "duration": 20.0,
+      "phase": "sample_complete",
+      "completed": 20,
+      "stop_reason": "sample_complete",
+      "day": 3,
+      "duplicate_of": null,
+      "video": "../bordercheck/run-1/playtest.mp4"
+    },
+    {
+      "id": "run-2",
+      "duration": 20.0,
+      "phase": "sample_complete",
+      "completed": 20,
+      "stop_reason": "sample_complete",
+      "day": 3,
+      "duplicate_of": "run-1",
+      "video": "../bordercheck/run-2/playtest.mp4"
+    },
+    {
+      "id": "run-3",
+      "duration": 20.0,
+      "phase": "sample_complete",
+      "completed": 20,
+      "stop_reason": "sample_complete",
+      "day": 3,
+      "duplicate_of": "run-1",
+      "video": "../bordercheck/run-3/playtest.mp4"
+    }
+  ]
+}

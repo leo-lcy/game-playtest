@@ -1,0 +1,262 @@
+[
+  {
+    "kind": "context",
+    "event": {
+      "start_s": 0.0,
+      "end_s": 0.13333333333333333,
+      "before": {
+        "x": 40,
+        "y": 79,
+        "lives": 2,
+        "time_left": 400,
+        "dead": false,
+        "clear": false
+      },
+      "after": {
+        "x": 43,
+        "y": 79,
+        "lives": 2,
+        "time_left": 400,
+        "dead": false,
+        "clear": false
+      },
+      "markers": [],
+      "decision": {
+        "choice": "right_run",
+        "latency_ms": 1527.534624998225,
+        "probabilities": {
+          "noop": 0.0,
+          "right": 0.2,
+          "right_jump": 0.0,
+          "right_run": 0.8,
+          "right_run_jump": 0.0,
+          "jump": 0.0,
+          "left": 0.0
+        }
+      }
+    },
+    "marker": null,
+    "images": [
+      {
+        "path": "evidence/001.jpg",
+        "time_s": 0.0
+      },
+      {
+        "path": "evidence/002.jpg",
+        "time_s": 0.016666666666666666
+      },
+      {
+        "path": "evidence/003.jpg",
+        "time_s": 0.05
+      },
+      {
+        "path": "evidence/004.jpg",
+        "time_s": 0.11666666666666667
+      }
+    ]
+  },
+  {
+    "kind": "context",
+    "event": {
+      "start_s": 5.6,
+      "end_s": 5.733333333333333,
+      "before": {
+        "x": 750,
+        "y": 143,
+        "lives": 2,
+        "time_left": 384,
+        "dead": false,
+        "clear": false
+      },
+      "after": {
+        "x": 764,
+        "y": 143,
+        "lives": 2,
+        "time_left": 383,
+        "dead": false,
+        "clear": false
+      },
+      "markers": [],
+      "decision": {
+        "choice": "right_jump",
+        "latency_ms": 792.6202089875005,
+        "probabilities": {
+          "noop": 0.02,
+          "right": 0.04,
+          "right_jump": 0.71,
+          "right_run": 0.03,
+          "right_run_jump": 0.15,
+          "jump": 0.03,
+          "left": 0.02
+        }
+      }
+    },
+    "marker": null,
+    "images": [
+      {
+        "path": "evidence/005.jpg",
+        "time_s": 5.583333333333333
+      },
+      {
+        "path": "evidence/006.jpg",
+        "time_s": 5.616666666666666
+      },
+      {
+        "path": "evidence/007.jpg",
+        "time_s": 5.65
+      },
+      {
+        "path": "evidence/008.jpg",
+        "time_s": 5.716666666666667
+      }
+    ]
+  },
+  {
+    "kind": "context",
+    "event": {
+      "start_s": 11.066666666666666,
+      "end_s": 11.2,
+      "before": {
+        "x": 1489,
+        "y": 92,
+        "lives": 2,
+        "time_left": 367,
+        "dead": false,
+        "clear": false
+      },
+      "after": {
+        "x": 1507,
+        "y": 79,
+        "lives": 2,
+        "time_left": 367,
+        "dead": false,
+        "clear": false
+      },
+      "markers": [],
+      "decision": {
+        "choice": "right_jump",
+        "latency_ms": 261.2929999886546,
+        "probabilities": {
+          "noop": 0.04,
+          "right": 0.05,
+          "right_jump": 0.6,
+          "right_run": 0.05,
+          "right_run_jump": 0.18,
+          "jump": 0.05,
+          "left": 0.03
+        }
+      }
+    },
+    "marker": null,
+    "images": [
+      {
+        "path": "evidence/009.jpg",
+        "time_s": 11.05
+      },
+      {
+        "path": "evidence/010.jpg",
+        "time_s": 11.083333333333334
+      },
+      {
+        "path": "evidence/011.jpg",
+        "time_s": 11.116666666666667
+      },
+      {
+        "path": "evidence/012.jpg",
+        "time_s": 11.183333333333334
+      }
+    ]
+  },
+  {
+    "kind": "end",
+    "event": {
+      "start_s": 11.2,
+      "end_s": 11.333333333333334,
+      "before": {
+        "x": 1507,
+        "y": 79,
+        "lives": 2,
+        "time_left": 367,
+        "dead": false,
+        "clear": false
+      },
+      "after": {
+        "x": 1521,
+        "y": 79,
+        "lives": 2,
+        "time_left": 366,
+        "dead": true,
+        "clear": false
+      },
+      "markers": [
+        {
+          "kind": "end",
+          "time_s": 11.316666666666666,
+          "before": {
+            "x": 1507,
+            "y": 79,
+            "lives": 2,
+            "time_left": 367,
+            "dead": false,
+            "clear": false
+          },
+          "after": {
+            "x": 1521,
+            "y": 79,
+            "lives": 2,
+            "time_left": 366,
+            "dead": true,
+            "clear": false
+          }
+        }
+      ],
+      "decision": {
+        "choice": "right_jump",
+        "latency_ms": 296.63674999028444,
+        "probabilities": {
+          "noop": 0.04,
+          "right": 0.05,
+          "right_jump": 0.59,
+          "right_run": 0.04,
+          "right_run_jump": 0.18,
+          "jump": 0.07,
+          "left": 0.03
+        }
+      }
+    },
+    "marker": {
+      "kind": "end",
+      "time_s": 11.316666666666666,
+      "before": {
+        "x": 1507,
+        "y": 79,
+        "lives": 2,
+        "time_left": 367,
+        "dead": false,
+        "clear": false
+      },
+      "after": {
+        "x": 1521,
+        "y": 79,
+        "lives": 2,
+        "time_left": 366,
+        "dead": true,
+        "clear": false
+      }
+    },
+    "images": [
+      {
+        "path": "evidence/012.jpg",
+        "time_s": 11.183333333333334
+      },
+      {
+        "path": "evidence/013.jpg",
+        "time_s": 11.25
+      },
+      {
+        "path": "evidence/014.jpg",
+        "time_s": 11.316666666666666
+      }
+    ]
+  }
+]

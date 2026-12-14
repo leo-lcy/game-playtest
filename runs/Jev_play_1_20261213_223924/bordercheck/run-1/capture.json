@@ -1,0 +1,11 @@
+{
+  "frames": 600,
+  "fps": 30,
+  "phase": "sample_complete",
+  "completed": 20,
+  "adapter": "bordercheck",
+  "day": 3,
+  "budget": 20,
+  "stop_reason": "sample_complete",
+  "source": "jev"
+}

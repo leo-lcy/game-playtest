@@ -1,0 +1,49 @@
+game,reviewer,dimension,rating
+bordercheck,deepseek,Feedback and feel,4
+bordercheck,deepseek,Meaningful choices,3
+bordercheck,deepseek,Challenge and fairness,4
+bordercheck,deepseek,Mastery potential,3
+bordercheck,deepseek,Curiosity and variety,3
+bordercheck,deepseek,Desire to play again,4
+bordercheck,kimi,Feedback and feel,4
+bordercheck,kimi,Meaningful choices,4
+bordercheck,kimi,Challenge and fairness,4
+bordercheck,kimi,Mastery potential,4
+bordercheck,kimi,Curiosity and variety,3
+bordercheck,kimi,Desire to play again,4
+dig,deepseek,Feedback and feel,4
+dig,deepseek,Meaningful choices,4
+dig,deepseek,Challenge and fairness,3
+dig,deepseek,Mastery potential,4
+dig,deepseek,Curiosity and variety,3
+dig,deepseek,Desire to play again,4
+dig,kimi,Feedback and feel,4
+dig,kimi,Meaningful choices,4
+dig,kimi,Challenge and fairness,3
+dig,kimi,Mastery potential,4
+dig,kimi,Curiosity and variety,3
+dig,kimi,Desire to play again,5
+mario,deepseek,Feedback and feel,4
+mario,deepseek,Meaningful choices,3
+mario,deepseek,Challenge and fairness,3
+mario,deepseek,Mastery potential,3
+mario,deepseek,Curiosity and variety,2
+mario,deepseek,Desire to play again,3
+mario,kimi,Feedback and feel,4
+mario,kimi,Meaningful choices,3
+mario,kimi,Challenge and fairness,3
+mario,kimi,Mastery potential,4
+mario,kimi,Curiosity and variety,3
+mario,kimi,Desire to play again,4
+skirmish,deepseek,Feedback and feel,3
+skirmish,deepseek,Meaningful choices,4
+skirmish,deepseek,Challenge and fairness,2
+skirmish,deepseek,Mastery potential,4
+skirmish,deepseek,Curiosity and variety,3
+skirmish,deepseek,Desire to play again,3
+skirmish,kimi,Feedback and feel,4
+skirmish,kimi,Meaningful choices,3
+skirmish,kimi,Challenge and fairness,2
+skirmish,kimi,Mastery potential,3
+skirmish,kimi,Curiosity and variety,3
+skirmish,kimi,Desire to play again,3

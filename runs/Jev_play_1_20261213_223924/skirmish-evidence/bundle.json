@@ -1,0 +1,35 @@
+{
+  "game": "skirmish",
+  "runs": [
+    {
+      "id": "run-1",
+      "duration": 11.3,
+      "phase": "end",
+      "completed": 12,
+      "stop_reason": "end",
+      "day": null,
+      "duplicate_of": null,
+      "video": "../skirmish/run-1/playtest.mp4"
+    },
+    {
+      "id": "run-2",
+      "duration": 11.2,
+      "phase": "end",
+      "completed": 10,
+      "stop_reason": "end",
+      "day": null,
+      "duplicate_of": null,
+      "video": "../skirmish/run-2/playtest.mp4"
+    },
+    {
+      "id": "run-3",
+      "duration": 11.3,
+      "phase": "end",
+      "completed": 10,
+      "stop_reason": "end",
+      "day": null,
+      "duplicate_of": "run-2",
+      "video": "../skirmish/run-3/playtest.mp4"
+    }
+  ]
+}

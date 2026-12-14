@@ -1,0 +1,10 @@
+{
+  "frames": 339,
+  "phase": "end",
+  "fps": 30,
+  "completed": 10,
+  "adapter": "skirmish",
+  "budget": 60,
+  "stop_reason": "end",
+  "source": "jev"
+}

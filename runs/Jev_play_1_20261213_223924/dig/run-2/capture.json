@@ -1,0 +1,10 @@
+{
+  "frames": 181,
+  "phase": "menu",
+  "fps": 30,
+  "completed": 31,
+  "adapter": "dig",
+  "budget": 300,
+  "stop_reason": "menu",
+  "source": "jev"
+}

@@ -4,6 +4,10 @@
 
 Jev controls the game. DeepSeek and Kimi can each review the same set of runs independently. Each report pairs a subjective judgment with actions and outcomes from the game log. [Read a sample review](docs/example-review.md) or [jump to installation](#installation).
 
+## Recorded experiments
+
+[Browse the four games, 12 videos and eight reviews](runs/Jev_play_1_20261213_223924/README.md) or [view the 48 ratings](runs/Jev_play_1_20261213_223924/ratings.csv). This repository includes the original gameplay frames, event logs and extracted evidence. The review design evolved during this batch, so the results illustrate the workflow and do not establish which reviewer is more accurate.
+
 ## How it works
 
 ![Game Playtest Harness pipeline showing Jev interaction, evidence extraction, independent DeepSeek and Kimi reviews, and event verification](docs/figures/architecture.svg)

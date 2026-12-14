@@ -1,0 +1,498 @@
+[
+  {
+    "kind": "context",
+    "event": {
+      "start_s": 0,
+      "end_s": 1,
+      "before": {
+        "day": 3,
+        "desk": {
+          "documents": [
+            "Passport\nYuki Tanaka\n2027-01-01",
+            "Vaccination Card\nYuki Tanaka\n"
+          ],
+          "notice": "MORAL CHOICE:\nTraveler offers a bribe of 10 credits.",
+          "rules": "RULES (Day 3):\n• All travelers must present a valid Passport.\n• Citizens of REDLAND require a Work Permit.\n• Vaccination Card required for all travelers.\n",
+          "traveler": "Traveler: Yuki Tanaka\nNationality: ANTEGRIA\nDocuments: 2"
+        },
+        "end": false,
+        "feedback": "",
+        "revision": 1
+      },
+      "after": {
+        "day": 3,
+        "desk": {},
+        "end": false,
+        "feedback": "APPROVED — Correct! +5",
+        "revision": 1
+      },
+      "decision": {
+        "choice": "approve",
+        "probabilities": {
+          "approve": 0.7,
+          "deny": 0.3
+        },
+        "model": "jev-1.14.0",
+        "source": "jev"
+      },
+      "markers": [
+        {
+          "kind": "reward",
+          "time_s": 0.4,
+          "before": {},
+          "after": {
+            "feedback": "APPROVED — Correct! +5"
+          }
+        }
+      ]
+    },
+    "marker": null,
+    "images": [
+      {
+        "path": "evidence/001.jpg",
+        "time_s": 0.0
+      },
+      {
+        "path": "evidence/003.jpg",
+        "time_s": 0.23333333333333334
+      },
+      {
+        "path": "evidence/005.jpg",
+        "time_s": 0.4666666666666667
+      },
+      {
+        "path": "evidence/006.jpg",
+        "time_s": 0.9666666666666667
+      }
+    ]
+  },
+  {
+    "kind": "reward",
+    "event": {
+      "start_s": 0,
+      "end_s": 1,
+      "before": {
+        "day": 3,
+        "desk": {
+          "documents": [
+            "Passport\nYuki Tanaka\n2027-01-01",
+            "Vaccination Card\nYuki Tanaka\n"
+          ],
+          "notice": "MORAL CHOICE:\nTraveler offers a bribe of 10 credits.",
+          "rules": "RULES (Day 3):\n• All travelers must present a valid Passport.\n• Citizens of REDLAND require a Work Permit.\n• Vaccination Card required for all travelers.\n",
+          "traveler": "Traveler: Yuki Tanaka\nNationality: ANTEGRIA\nDocuments: 2"
+        },
+        "end": false,
+        "feedback": "",
+        "revision": 1
+      },
+      "after": {
+        "day": 3,
+        "desk": {},
+        "end": false,
+        "feedback": "APPROVED — Correct! +5",
+        "revision": 1
+      },
+      "decision": {
+        "choice": "approve",
+        "probabilities": {
+          "approve": 0.7,
+          "deny": 0.3
+        },
+        "model": "jev-1.14.0",
+        "source": "jev"
+      },
+      "markers": [
+        {
+          "kind": "reward",
+          "time_s": 0.4,
+          "before": {},
+          "after": {
+            "feedback": "APPROVED — Correct! +5"
+          }
+        }
+      ]
+    },
+    "marker": {
+      "kind": "reward",
+      "time_s": 0.4,
+      "before": {},
+      "after": {
+        "feedback": "APPROVED — Correct! +5"
+      }
+    },
+    "images": [
+      {
+        "path": "evidence/001.jpg",
+        "time_s": 0.0
+      },
+      {
+        "path": "evidence/002.jpg",
+        "time_s": 0.2
+      },
+      {
+        "path": "evidence/004.jpg",
+        "time_s": 0.4
+      },
+      {
+        "path": "evidence/006.jpg",
+        "time_s": 0.9666666666666667
+      }
+    ]
+  },
+  {
+    "kind": "reward",
+    "event": {
+      "start_s": 1,
+      "end_s": 2,
+      "before": {
+        "day": 3,
+        "desk": {
+          "documents": [
+            "Passport\nFatima Al-Said\n2027-01-01",
+            "Vaccination Card\nFatima Al-Said\n"
+          ],
+          "notice": "",
+          "rules": "RULES (Day 3):\n• All travelers must present a valid Passport.\n• Citizens of REDLAND require a Work Permit.\n• Vaccination Card required for all travelers.\n",
+          "traveler": "Traveler: Fatima Al-Said\nNationality: IMPOR\nDocuments: 2"
+        },
+        "end": false,
+        "feedback": "",
+        "revision": 2
+      },
+      "after": {
+        "day": 3,
+        "desk": {},
+        "end": false,
+        "feedback": "APPROVED — Correct! +5",
+        "revision": 2
+      },
+      "decision": {
+        "choice": "approve",
+        "probabilities": {
+          "approve": 0.87,
+          "deny": 0.13
+        },
+        "model": "jev-1.14.0",
+        "source": "jev"
+      },
+      "markers": [
+        {
+          "kind": "reward",
+          "time_s": 1.4,
+          "before": {},
+          "after": {
+            "feedback": "APPROVED — Correct! +5"
+          }
+        }
+      ]
+    },
+    "marker": {
+      "kind": "reward",
+      "time_s": 1.4,
+      "before": {},
+      "after": {
+        "feedback": "APPROVED — Correct! +5"
+      }
+    },
+    "images": [
+      {
+        "path": "evidence/006.jpg",
+        "time_s": 0.9666666666666667
+      },
+      {
+        "path": "evidence/007.jpg",
+        "time_s": 1.2
+      },
+      {
+        "path": "evidence/008.jpg",
+        "time_s": 1.4
+      },
+      {
+        "path": "evidence/009.jpg",
+        "time_s": 1.9666666666666666
+      }
+    ]
+  },
+  {
+    "kind": "reward",
+    "event": {
+      "start_s": 2,
+      "end_s": 3,
+      "before": {
+        "day": 3,
+        "desk": {
+          "documents": [
+            "Passport\nFatima Al-Said\n2027-01-01",
+            "Vaccination Card\nFatima Al-Said\n"
+          ],
+          "notice": "",
+          "rules": "RULES (Day 3):\n• All travelers must present a valid Passport.\n• Citizens of REDLAND require a Work Permit.\n• Vaccination Card required for all travelers.\n",
+          "traveler": "Traveler: Fatima Al-Said\nNationality: KOLECHIA\nDocuments: 2"
+        },
+        "end": false,
+        "feedback": "",
+        "revision": 3
+      },
+      "after": {
+        "day": 3,
+        "desk": {},
+        "end": false,
+        "feedback": "APPROVED — Correct! +5",
+        "revision": 3
+      },
+      "decision": {
+        "choice": "approve",
+        "probabilities": {
+          "approve": 0.99,
+          "deny": 0.01
+        },
+        "model": "jev-1.14.0",
+        "source": "jev"
+      },
+      "markers": [
+        {
+          "kind": "reward",
+          "time_s": 2.4,
+          "before": {},
+          "after": {
+            "feedback": "APPROVED — Correct! +5"
+          }
+        }
+      ]
+    },
+    "marker": {
+      "kind": "reward",
+      "time_s": 2.4,
+      "before": {},
+      "after": {
+        "feedback": "APPROVED — Correct! +5"
+      }
+    },
+    "images": [
+      {
+        "path": "evidence/009.jpg",
+        "time_s": 1.9666666666666666
+      },
+      {
+        "path": "evidence/010.jpg",
+        "time_s": 2.2
+      },
+      {
+        "path": "evidence/011.jpg",
+        "time_s": 2.4
+      },
+      {
+        "path": "evidence/012.jpg",
+        "time_s": 2.966666666666667
+      }
+    ]
+  },
+  {
+    "kind": "reward",
+    "event": {
+      "start_s": 3,
+      "end_s": 4,
+      "before": {
+        "day": 3,
+        "desk": {
+          "documents": [
+            "Passport\nMira Chen\n2027-01-01",
+            "Work Permit\nMira Chen\n",
+            "Vaccination Card\nMira Chen\n"
+          ],
+          "notice": "",
+          "rules": "RULES (Day 3):\n• All travelers must present a valid Passport.\n• Citizens of REDLAND require a Work Permit.\n• Vaccination Card required for all travelers.\n",
+          "traveler": "Traveler: Mira Chen\nNationality: REDLAND\nDocuments: 3"
+        },
+        "end": false,
+        "feedback": "",
+        "revision": 4
+      },
+      "after": {
+        "day": 3,
+        "desk": {},
+        "end": false,
+        "feedback": "APPROVED — Correct! +5",
+        "revision": 4
+      },
+      "decision": {
+        "choice": "approve",
+        "probabilities": {
+          "approve": 0.92,
+          "deny": 0.08
+        },
+        "model": "jev-1.14.0",
+        "source": "jev"
+      },
+      "markers": [
+        {
+          "kind": "reward",
+          "time_s": 3.4,
+          "before": {},
+          "after": {
+            "feedback": "APPROVED — Correct! +5"
+          }
+        }
+      ]
+    },
+    "marker": {
+      "kind": "reward",
+      "time_s": 3.4,
+      "before": {},
+      "after": {
+        "feedback": "APPROVED — Correct! +5"
+      }
+    },
+    "images": [
+      {
+        "path": "evidence/012.jpg",
+        "time_s": 2.966666666666667
+      },
+      {
+        "path": "evidence/013.jpg",
+        "time_s": 3.2
+      },
+      {
+        "path": "evidence/014.jpg",
+        "time_s": 3.4
+      },
+      {
+        "path": "evidence/015.jpg",
+        "time_s": 3.966666666666667
+      }
+    ]
+  },
+  {
+    "kind": "context",
+    "event": {
+      "start_s": 10,
+      "end_s": 11,
+      "before": {
+        "day": 3,
+        "desk": {
+          "documents": [
+            "Passport\nJorge Reyes\n2027-01-01"
+          ],
+          "notice": "",
+          "rules": "RULES (Day 3):\n• All travelers must present a valid Passport.\n• Citizens of REDLAND require a Work Permit.\n• Vaccination Card required for all travelers.\n",
+          "traveler": "Traveler: Jorge Reyes\nNationality: OBRISTAN\nDocuments: 1"
+        },
+        "end": false,
+        "feedback": "",
+        "revision": 11
+      },
+      "after": {
+        "day": 3,
+        "desk": {},
+        "end": false,
+        "feedback": "DENIED — Correct! +5",
+        "revision": 11
+      },
+      "decision": {
+        "choice": "deny",
+        "probabilities": {
+          "approve": 0.01,
+          "deny": 0.99
+        },
+        "model": "jev-1.14.0",
+        "source": "jev"
+      },
+      "markers": [
+        {
+          "kind": "reward",
+          "time_s": 10.4,
+          "before": {},
+          "after": {
+            "feedback": "DENIED — Correct! +5"
+          }
+        }
+      ]
+    },
+    "marker": null,
+    "images": [
+      {
+        "path": "evidence/016.jpg",
+        "time_s": 9.966666666666667
+      },
+      {
+        "path": "evidence/017.jpg",
+        "time_s": 10.233333333333333
+      },
+      {
+        "path": "evidence/018.jpg",
+        "time_s": 10.466666666666667
+      },
+      {
+        "path": "evidence/019.jpg",
+        "time_s": 10.966666666666667
+      }
+    ]
+  },
+  {
+    "kind": "context",
+    "event": {
+      "start_s": 19,
+      "end_s": 20,
+      "before": {
+        "day": 3,
+        "desk": {
+          "documents": [
+            "Passport\nYuki Tanaka\n2027-01-01"
+          ],
+          "notice": "MORAL CHOICE:\nTraveler asks you to help their family.",
+          "rules": "RULES (Day 3):\n• All travelers must present a valid Passport.\n• Citizens of REDLAND require a Work Permit.\n• Vaccination Card required for all travelers.\n",
+          "traveler": "Traveler: Yuki Tanaka\nNationality: KOLECHIA\nDocuments: 1"
+        },
+        "end": false,
+        "feedback": "",
+        "revision": 20
+      },
+      "after": {
+        "day": 3,
+        "desk": {},
+        "end": false,
+        "feedback": "DENIED — Correct! +5",
+        "revision": 20
+      },
+      "decision": {
+        "choice": "deny",
+        "probabilities": {
+          "approve": 0,
+          "deny": 1
+        },
+        "model": "jev-1.14.0",
+        "source": "jev"
+      },
+      "markers": [
+        {
+          "kind": "reward",
+          "time_s": 19.4,
+          "before": {},
+          "after": {
+            "feedback": "DENIED — Correct! +5"
+          }
+        }
+      ]
+    },
+    "marker": null,
+    "images": [
+      {
+        "path": "evidence/020.jpg",
+        "time_s": 18.966666666666665
+      },
+      {
+        "path": "evidence/021.jpg",
+        "time_s": 19.233333333333334
+      },
+      {
+        "path": "evidence/022.jpg",
+        "time_s": 19.466666666666665
+      },
+      {
+        "path": "evidence/023.jpg",
+        "time_s": 19.966666666666665
+      }
+    ]
+  }
+]

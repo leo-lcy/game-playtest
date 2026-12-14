@@ -1,0 +1,1 @@
+Control the diver with Left/Right and Space. Shoot downward to break blocks and use recoil to change your fall. Descend, avoid damage, collect gems and reach shops.

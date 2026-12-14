@@ -1,0 +1,10 @@
+{
+  "frames": 1800,
+  "phase": "descent",
+  "fps": 30,
+  "completed": 300,
+  "adapter": "dig",
+  "budget": 300,
+  "stop_reason": "decision_limit",
+  "source": "jev"
+}

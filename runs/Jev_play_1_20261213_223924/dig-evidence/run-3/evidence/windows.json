@@ -1,0 +1,639 @@
+[
+  {
+    "kind": "context",
+    "event": {
+      "markers": [],
+      "start_s": 0,
+      "end_s": 0.2,
+      "before": {
+        "depth": 0,
+        "firing": false,
+        "gems": 0,
+        "hp": 3,
+        "paused": true,
+        "phase": "descent",
+        "x": 640
+      },
+      "after": {
+        "depth": 0,
+        "firing": false,
+        "gems": 0,
+        "hp": 3,
+        "paused": true,
+        "phase": "descent",
+        "x": 611.499938964844
+      },
+      "decision": {
+        "choice": "left",
+        "probabilities": {
+          "wait": 0.08,
+          "left": 0.23,
+          "right": 0.2,
+          "fire": 0.22,
+          "left_fire": 0.16,
+          "right_fire": 0.11
+        },
+        "model": "jev-1.14.0",
+        "source": "jev",
+        "labels": {
+          "wait": "Release all keys",
+          "left": "Hold Left Arrow to move left",
+          "right": "Hold Right Arrow to move right",
+          "fire": "Hold Space to fire downward",
+          "left_fire": "Hold Left Arrow and Space",
+          "right_fire": "Hold Right Arrow and Space"
+        },
+        "latency_ms": 1442
+      }
+    },
+    "marker": null,
+    "images": [
+      {
+        "path": "evidence/001.jpg",
+        "time_s": 0.0
+      },
+      {
+        "path": "evidence/002.jpg",
+        "time_s": 0.03333333333333333
+      },
+      {
+        "path": "evidence/003.jpg",
+        "time_s": 0.06666666666666667
+      },
+      {
+        "path": "evidence/004.jpg",
+        "time_s": 0.16666666666666666
+      }
+    ]
+  },
+  {
+    "kind": "fire_input_started",
+    "event": {
+      "markers": [
+        {
+          "kind": "fire_input_started",
+          "time_s": 0.6,
+          "before": {
+            "depth": 1,
+            "firing": false,
+            "gems": 0,
+            "hp": 3,
+            "paused": true,
+            "phase": "descent",
+            "x": 634
+          },
+          "after": {
+            "depth": 1,
+            "firing": true,
+            "gems": 0,
+            "hp": 3,
+            "paused": true,
+            "phase": "descent",
+            "x": 640.167053222656
+          }
+        }
+      ],
+      "start_s": 0.6,
+      "end_s": 0.8,
+      "before": {
+        "depth": 1,
+        "firing": false,
+        "gems": 0,
+        "hp": 3,
+        "paused": true,
+        "phase": "descent",
+        "x": 634
+      },
+      "after": {
+        "depth": 1,
+        "firing": true,
+        "gems": 0,
+        "hp": 3,
+        "paused": true,
+        "phase": "descent",
+        "x": 649.500366210938
+      },
+      "decision": {
+        "choice": "fire",
+        "probabilities": {
+          "wait": 0.06,
+          "left": 0.19,
+          "right": 0.18,
+          "fire": 0.25,
+          "left_fire": 0.17,
+          "right_fire": 0.15
+        },
+        "model": "jev-1.14.0",
+        "source": "jev",
+        "labels": {
+          "wait": "Release all keys",
+          "left": "Hold Left Arrow to move left",
+          "right": "Hold Right Arrow to move right",
+          "fire": "Hold Space to fire downward",
+          "left_fire": "Hold Left Arrow and Space",
+          "right_fire": "Hold Right Arrow and Space"
+        },
+        "latency_ms": 1892
+      }
+    },
+    "marker": {
+      "kind": "fire_input_started",
+      "time_s": 0.6,
+      "before": {
+        "depth": 1,
+        "firing": false,
+        "gems": 0,
+        "hp": 3,
+        "paused": true,
+        "phase": "descent",
+        "x": 634
+      },
+      "after": {
+        "depth": 1,
+        "firing": true,
+        "gems": 0,
+        "hp": 3,
+        "paused": true,
+        "phase": "descent",
+        "x": 640.167053222656
+      }
+    },
+    "images": [
+      {
+        "path": "evidence/005.jpg",
+        "time_s": 0.5666666666666667
+      },
+      {
+        "path": "evidence/006.jpg",
+        "time_s": 0.6
+      },
+      {
+        "path": "evidence/007.jpg",
+        "time_s": 0.7666666666666667
+      }
+    ]
+  },
+  {
+    "kind": "reward",
+    "event": {
+      "markers": [
+        {
+          "kind": "reward",
+          "time_s": 3.466666666666667,
+          "before": {
+            "depth": 6,
+            "firing": true,
+            "gems": 0,
+            "hp": 3,
+            "paused": true,
+            "phase": "descent",
+            "x": 772.925231933594
+          },
+          "after": {
+            "depth": 6,
+            "firing": true,
+            "gems": 2,
+            "hp": 3,
+            "paused": true,
+            "phase": "descent",
+            "x": 772.925598144531
+          }
+        }
+      ],
+      "start_s": 3.4,
+      "end_s": 3.6,
+      "before": {
+        "depth": 6,
+        "firing": true,
+        "gems": 0,
+        "hp": 3,
+        "paused": true,
+        "phase": "descent",
+        "x": 772.925231933594
+      },
+      "after": {
+        "depth": 6,
+        "firing": true,
+        "gems": 2,
+        "hp": 3,
+        "paused": true,
+        "phase": "descent",
+        "x": 772.925231933594
+      },
+      "decision": {
+        "choice": "right_fire",
+        "probabilities": {
+          "wait": 0.04,
+          "left": 0.19,
+          "right": 0.11,
+          "fire": 0.21,
+          "left_fire": 0.19,
+          "right_fire": 0.26
+        },
+        "model": "jev-1.14.0",
+        "source": "jev",
+        "labels": {
+          "wait": "Release all keys",
+          "left": "Hold Left Arrow to move left",
+          "right": "Hold Right Arrow to move right",
+          "fire": "Hold Space to fire downward",
+          "left_fire": "Hold Left Arrow and Space",
+          "right_fire": "Hold Right Arrow and Space"
+        },
+        "latency_ms": 1403
+      }
+    },
+    "marker": {
+      "kind": "reward",
+      "time_s": 3.466666666666667,
+      "before": {
+        "depth": 6,
+        "firing": true,
+        "gems": 0,
+        "hp": 3,
+        "paused": true,
+        "phase": "descent",
+        "x": 772.925231933594
+      },
+      "after": {
+        "depth": 6,
+        "firing": true,
+        "gems": 2,
+        "hp": 3,
+        "paused": true,
+        "phase": "descent",
+        "x": 772.925598144531
+      }
+    },
+    "images": [
+      {
+        "path": "evidence/008.jpg",
+        "time_s": 3.3666666666666667
+      },
+      {
+        "path": "evidence/009.jpg",
+        "time_s": 3.433333333333333
+      },
+      {
+        "path": "evidence/010.jpg",
+        "time_s": 3.466666666666667
+      },
+      {
+        "path": "evidence/011.jpg",
+        "time_s": 3.566666666666667
+      }
+    ]
+  },
+  {
+    "kind": "damage",
+    "event": {
+      "markers": [
+        {
+          "kind": "damage",
+          "time_s": 3.966666666666667,
+          "before": {
+            "depth": 7,
+            "firing": true,
+            "gems": 2,
+            "hp": 3,
+            "paused": true,
+            "phase": "descent",
+            "x": 772.925231933594
+          },
+          "after": {
+            "depth": 7,
+            "firing": true,
+            "gems": 2,
+            "hp": 2,
+            "paused": true,
+            "phase": "descent",
+            "x": 772.925231933594
+          }
+        }
+      ],
+      "start_s": 3.8,
+      "end_s": 4,
+      "before": {
+        "depth": 7,
+        "firing": true,
+        "gems": 2,
+        "hp": 3,
+        "paused": true,
+        "phase": "descent",
+        "x": 772.925231933594
+      },
+      "after": {
+        "depth": 7,
+        "firing": true,
+        "gems": 2,
+        "hp": 2,
+        "paused": true,
+        "phase": "descent",
+        "x": 772.925231933594
+      },
+      "decision": {
+        "choice": "right_fire",
+        "probabilities": {
+          "wait": 0.05,
+          "left": 0.24,
+          "right": 0.12,
+          "fire": 0.13,
+          "left_fire": 0.19,
+          "right_fire": 0.27
+        },
+        "model": "jev-1.14.0",
+        "source": "jev",
+        "labels": {
+          "wait": "Release all keys",
+          "left": "Hold Left Arrow to move left",
+          "right": "Hold Right Arrow to move right",
+          "fire": "Hold Space to fire downward",
+          "left_fire": "Hold Left Arrow and Space",
+          "right_fire": "Hold Right Arrow and Space"
+        },
+        "latency_ms": 1165
+      }
+    },
+    "marker": {
+      "kind": "damage",
+      "time_s": 3.966666666666667,
+      "before": {
+        "depth": 7,
+        "firing": true,
+        "gems": 2,
+        "hp": 3,
+        "paused": true,
+        "phase": "descent",
+        "x": 772.925231933594
+      },
+      "after": {
+        "depth": 7,
+        "firing": true,
+        "gems": 2,
+        "hp": 2,
+        "paused": true,
+        "phase": "descent",
+        "x": 772.925231933594
+      }
+    },
+    "images": [
+      {
+        "path": "evidence/012.jpg",
+        "time_s": 3.7666666666666666
+      },
+      {
+        "path": "evidence/013.jpg",
+        "time_s": 3.8666666666666667
+      },
+      {
+        "path": "evidence/014.jpg",
+        "time_s": 3.966666666666667
+      },
+      {
+        "path": "evidence/015.jpg",
+        "time_s": 4.033333333333333
+      }
+    ]
+  },
+  {
+    "kind": "damage",
+    "event": {
+      "markers": [
+        {
+          "kind": "damage",
+          "time_s": 19.8,
+          "before": {
+            "depth": 43,
+            "firing": true,
+            "gems": 6,
+            "hp": 2,
+            "paused": true,
+            "phase": "descent",
+            "x": 868.925231933594
+          },
+          "after": {
+            "depth": 43,
+            "firing": true,
+            "gems": 6,
+            "hp": 1,
+            "paused": true,
+            "phase": "descent",
+            "x": 870.091918945312
+          }
+        }
+      ],
+      "start_s": 19.8,
+      "end_s": 20,
+      "before": {
+        "depth": 43,
+        "firing": true,
+        "gems": 6,
+        "hp": 2,
+        "paused": true,
+        "phase": "descent",
+        "x": 868.925231933594
+      },
+      "after": {
+        "depth": 43,
+        "firing": true,
+        "gems": 6,
+        "hp": 1,
+        "paused": true,
+        "phase": "descent",
+        "x": 897.42529296875
+      },
+      "decision": {
+        "choice": "right_fire",
+        "probabilities": {
+          "wait": 0.04,
+          "left": 0.22,
+          "right": 0.13,
+          "fire": 0.11,
+          "left_fire": 0.23,
+          "right_fire": 0.27
+        },
+        "model": "jev-1.14.0",
+        "source": "jev",
+        "labels": {
+          "wait": "Release all keys",
+          "left": "Hold Left Arrow to move left",
+          "right": "Hold Right Arrow to move right",
+          "fire": "Hold Space to fire downward",
+          "left_fire": "Hold Left Arrow and Space",
+          "right_fire": "Hold Right Arrow and Space"
+        },
+        "latency_ms": 2548
+      }
+    },
+    "marker": {
+      "kind": "damage",
+      "time_s": 19.8,
+      "before": {
+        "depth": 43,
+        "firing": true,
+        "gems": 6,
+        "hp": 2,
+        "paused": true,
+        "phase": "descent",
+        "x": 868.925231933594
+      },
+      "after": {
+        "depth": 43,
+        "firing": true,
+        "gems": 6,
+        "hp": 1,
+        "paused": true,
+        "phase": "descent",
+        "x": 870.091918945312
+      }
+    },
+    "images": [
+      {
+        "path": "evidence/016.jpg",
+        "time_s": 19.766666666666666
+      },
+      {
+        "path": "evidence/017.jpg",
+        "time_s": 19.8
+      },
+      {
+        "path": "evidence/018.jpg",
+        "time_s": 19.966666666666665
+      }
+    ]
+  },
+  {
+    "kind": "context",
+    "event": {
+      "markers": [],
+      "start_s": 30.2,
+      "end_s": 30.4,
+      "before": {
+        "depth": 96,
+        "firing": false,
+        "gems": 6,
+        "hp": 1,
+        "paused": true,
+        "phase": "descent",
+        "x": 1822.91577148438
+      },
+      "after": {
+        "depth": 99,
+        "firing": false,
+        "gems": 6,
+        "hp": 1,
+        "paused": true,
+        "phase": "descent",
+        "x": 1778.91625976562
+      },
+      "decision": {
+        "choice": "left",
+        "probabilities": {
+          "wait": 0.04,
+          "left": 0.25,
+          "right": 0.16,
+          "fire": 0.13,
+          "left_fire": 0.2,
+          "right_fire": 0.22
+        },
+        "model": "jev-1.14.0",
+        "source": "jev",
+        "labels": {
+          "wait": "Release all keys",
+          "left": "Hold Left Arrow to move left",
+          "right": "Hold Right Arrow to move right",
+          "fire": "Hold Space to fire downward",
+          "left_fire": "Hold Left Arrow and Space",
+          "right_fire": "Hold Right Arrow and Space"
+        },
+        "latency_ms": 1852
+      }
+    },
+    "marker": null,
+    "images": [
+      {
+        "path": "evidence/019.jpg",
+        "time_s": 30.166666666666668
+      },
+      {
+        "path": "evidence/020.jpg",
+        "time_s": 30.233333333333334
+      },
+      {
+        "path": "evidence/021.jpg",
+        "time_s": 30.266666666666666
+      },
+      {
+        "path": "evidence/022.jpg",
+        "time_s": 30.366666666666667
+      }
+    ]
+  },
+  {
+    "kind": "context",
+    "event": {
+      "markers": [],
+      "start_s": 59.8,
+      "end_s": 60,
+      "before": {
+        "depth": 390,
+        "firing": true,
+        "gems": 6,
+        "hp": 1,
+        "paused": true,
+        "phase": "descent",
+        "x": 4509.44189453125
+      },
+      "after": {
+        "depth": 391,
+        "firing": true,
+        "gems": 6,
+        "hp": 1,
+        "paused": true,
+        "phase": "descent",
+        "x": 4553.43994140625
+      },
+      "decision": {
+        "choice": "right_fire",
+        "probabilities": {
+          "wait": 0.04,
+          "left": 0.19,
+          "right": 0.2,
+          "fire": 0.13,
+          "left_fire": 0.15,
+          "right_fire": 0.29
+        },
+        "model": "jev-1.14.0",
+        "source": "jev",
+        "labels": {
+          "wait": "Release all keys",
+          "left": "Hold Left Arrow to move left",
+          "right": "Hold Right Arrow to move right",
+          "fire": "Hold Space to fire downward",
+          "left_fire": "Hold Left Arrow and Space",
+          "right_fire": "Hold Right Arrow and Space"
+        },
+        "latency_ms": 2644
+      }
+    },
+    "marker": null,
+    "images": [
+      {
+        "path": "evidence/023.jpg",
+        "time_s": 59.766666666666666
+      },
+      {
+        "path": "evidence/024.jpg",
+        "time_s": 59.833333333333336
+      },
+      {
+        "path": "evidence/025.jpg",
+        "time_s": 59.86666666666667
+      },
+      {
+        "path": "evidence/026.jpg",
+        "time_s": 59.96666666666667
+      }
+    ]
+  }
+]

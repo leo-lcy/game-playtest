@@ -1,0 +1,1 @@
+Command a squad on a grid. Move units, attack a reachable enemy, use cover, avoid hazards and end the turn. Defeat the opposing squad. Enemies act after End turn.

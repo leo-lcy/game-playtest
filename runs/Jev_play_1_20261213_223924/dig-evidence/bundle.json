@@ -1,0 +1,35 @@
+{
+  "game": "dig",
+  "runs": [
+    {
+      "id": "run-1",
+      "duration": 15.233333333333333,
+      "phase": "menu",
+      "completed": 77,
+      "stop_reason": "menu",
+      "day": null,
+      "duplicate_of": null,
+      "video": "../dig/run-1/playtest.mp4"
+    },
+    {
+      "id": "run-2",
+      "duration": 6.033333333333333,
+      "phase": "menu",
+      "completed": 31,
+      "stop_reason": "menu",
+      "day": null,
+      "duplicate_of": null,
+      "video": "../dig/run-2/playtest.mp4"
+    },
+    {
+      "id": "run-3",
+      "duration": 60.0,
+      "phase": "descent",
+      "completed": 300,
+      "stop_reason": "decision_limit",
+      "day": null,
+      "duplicate_of": null,
+      "video": "../dig/run-3/playtest.mp4"
+    }
+  ]
+}
